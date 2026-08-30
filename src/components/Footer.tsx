@@ -92,24 +92,6 @@ export default function Footer() {
                 </svg>
               </a>
             </div>
-
-            {/* Trustpilot Badge */}
-            <div className="mt-2 flex self-start">
-              <a
-                href="https://www.trustpilot.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 px-3.5 py-1.5 min-h-[40px] bg-white border border-[#00b67a] rounded-[4px] text-black font-sans font-bold text-[11px] transition-colors duration-150 select-none shadow-sm"
-              >
-                <span className="text-[#191919]">Review us on</span>
-                <span className="flex items-center gap-0.5 text-[#00b67a]">
-                  <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                  Trustpilot
-                </span>
-              </a>
-            </div>
           </div>
 
           {/* Bio / Call to action */}
