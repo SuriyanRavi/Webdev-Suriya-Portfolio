@@ -97,9 +97,9 @@ export default function ContactForm() {
   return (
     <motion.section
       id="contact"
-      initial={{ opacity: 0, y: 30 }}
+      initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-100px" }}
+      viewport={{ once: true, amount: 0.05 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       className="max-w-[1280px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 py-12 sm:py-16 md:py-24 overflow-hidden"
     >
@@ -236,6 +236,7 @@ export default function ContactForm() {
                   type="text"
                   id="name"
                   name="name"
+                  autoComplete="name"
                   placeholder="John Doe"
                   value={formData.name}
                   onChange={handleChange}
@@ -255,6 +256,7 @@ export default function ContactForm() {
                   type="email"
                   id="email"
                   name="email"
+                  autoComplete="email"
                   placeholder="john@example.com"
                   value={formData.email}
                   onChange={handleChange}
