@@ -13,6 +13,34 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "busytofitdaily",
+    title: "BusyToFitDaily",
+    summary: "Full-Stack Fitness Membership & Workout Platform targeting 50,000+ members.",
+    description:
+      "A production-grade fitness membership and workout platform targeting 50,000+ members, built with Next.js, TypeScript, and Supabase (PostgreSQL), featuring automated WhatsApp Cloud API onboarding, Razorpay payments, and an admin management panel.",
+    highlights: [
+      "Secured workout access and automated onboarding into a five-day Foundation Week flow by integrating WhatsApp Cloud API OTP and notifications.",
+      "Enabled online payments and admin management by integrating Razorpay and building an admin panel.",
+      "Increased development speed by an estimated 80% using ChatGPT, Claude Code, GitHub Copilot, and Cursor.",
+    ],
+    stack: [
+      "Next.js",
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "Razorpay",
+      "WhatsApp Cloud API",
+      "Vercel",
+      "SEO",
+      "Google Analytics",
+    ],
+    liveUrl: "https://busytofitdaily.world/",
+    thumbnail: "/projects/busytofitdaily.png",
+    featured: true,
+  },
+  {
     slug: "personal-tracker-app",
     title: "Personal-Tracker-App",
     summary: "Personal Tracker which helps you track consistency and productivity.",

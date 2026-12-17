@@ -1,5 +1,6 @@
 import React from "react";
 import Hero from "@/components/Hero";
+import HeroMarquee from "@/components/HeroMarquee";
 import DashboardSection from "@/components/DashboardSection";
 import ProjectGrid from "@/components/ProjectGrid";
 import About from "@/components/About";
@@ -14,6 +15,9 @@ export default function Home() {
     <div className="flex flex-col w-full">
       {/* Hero Section */}
       <Hero />
+
+      {/* Marquee Section */}
+      <HeroMarquee />
 
       {/* Dashboard Section */}
       <DashboardSection />

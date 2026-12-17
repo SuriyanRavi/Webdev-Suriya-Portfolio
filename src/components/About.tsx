@@ -81,7 +81,7 @@ export default function About() {
 
           <div className="flex flex-col gap-3.5 sm:gap-4 text-text-secondary text-base leading-relaxed font-sans">
             <p>
-              I&apos;m {profile.fullName}, a passionate frontend developer based in India, dedicated to building impactful and user-friendly web interfaces. I specialize in React, Next.js, and modern frontend technologies, focusing on writing clean, semantic, and highly interactive code.
+              I&apos;m {profile.fullName}, a passionate Web Developer & Tech Creator based in India, dedicated to building impactful and user-friendly web interfaces. I specialize in React, Next.js, and modern frontend technologies, focusing on writing clean, semantic, and highly interactive code.
             </p>
             <p>
               When I&apos;m not coding, I&apos;m brainstorming new ideas, learning emerging tech, or helping others grow. I believe in consistency, curiosity, and leveling up every day.

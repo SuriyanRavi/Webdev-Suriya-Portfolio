@@ -59,23 +59,31 @@ const getTechIconPath = (techName: string): string => {
   if (lower.includes("vercel")) return "/icons/vercel.png";
   if (lower.includes("npm")) return "/icons/npm.png";
   if (lower.includes("figma")) return "/icons/figma.png";
+  if (lower.includes("claude")) return "/icons/claude-code.jpg";
+  if (lower.includes("antigravity")) return "/icons/antigravity.jpg";
+  if (lower.includes("codex")) return "/icons/codex.jpg";
+  if (lower.includes("opencode")) return "/icons/opencode.jpg";
   
   return `/icons/${lower}.png`;
 };
 
 // All skills from Skills & Technologies section (except Responsive, Web Accessibility, NPM, and Figma)
 const skillsList = [
-  { name: "React", x: "8%", y: "10%", delay: 0 },
-  { name: "Next.js", x: "60%", y: "16%", delay: 0.4 },
-  { name: "TypeScript", x: "36%", y: "28%", delay: 0.2 },
-  { name: "JavaScript", x: "8%", y: "36%", delay: 0.6 },
-  { name: "HTML5", x: "65%", y: "46%", delay: 0.3 },
-  { name: "CSS3", x: "38%", y: "54%", delay: 0.8 },
-  { name: "Tailwind CSS", x: "6%", y: "64%", delay: 0.5 },
-  { name: "PostgreSQL", x: "60%", y: "72%", delay: 0.1 },
-  { name: "Git", x: "36%", y: "80%", delay: 0.7 },
-  { name: "Supabase", x: "8%", y: "86%", delay: 0.3 },
-  { name: "Vercel", x: "65%", y: "92%", delay: 0.9 },
+  { name: "React", x: "6%", y: "6%", delay: 0 },
+  { name: "Next.js", x: "60%", y: "8%", delay: 0.4 },
+  { name: "Claude Code", x: "28%", y: "18%", delay: 0.15 },
+  { name: "TypeScript", x: "62%", y: "24%", delay: 0.2 },
+  { name: "Antigravity", x: "6%", y: "28%", delay: 0.45 },
+  { name: "JavaScript", x: "36%", y: "36%", delay: 0.6 },
+  { name: "Codex", x: "68%", y: "40%", delay: 0.25 },
+  { name: "HTML5", x: "8%", y: "48%", delay: 0.3 },
+  { name: "CSS3", x: "42%", y: "52%", delay: 0.8 },
+  { name: "Opencode", x: "64%", y: "60%", delay: 0.55 },
+  { name: "Tailwind CSS", x: "6%", y: "66%", delay: 0.5 },
+  { name: "PostgreSQL", x: "56%", y: "74%", delay: 0.1 },
+  { name: "Git", x: "32%", y: "80%", delay: 0.7 },
+  { name: "Supabase", x: "6%", y: "88%", delay: 0.3 },
+  { name: "Vercel", x: "64%", y: "90%", delay: 0.9 },
 ];
 
 export default function DashboardSection() {
@@ -189,6 +197,24 @@ export default function DashboardSection() {
 
             {/* Interactive floating skills cloud container */}
             <div className="flex-1 w-full relative min-h-[260px] sm:min-h-[300px] lg:min-h-[380px] select-none mt-3 sm:mt-4">
+              {/* Rotating Geodesic Wireframe Globe */}
+              <motion.svg
+                viewBox="0 0 400 400"
+                animate={shouldReduceMotion ? {} : { rotate: 360 }}
+                transition={{ duration: 28, repeat: Infinity, ease: "linear" }}
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[260px] h-[260px] sm:w-[300px] sm:h-[300px] text-accent/20 pointer-events-none"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="200" cy="200" r="170" stroke="currentColor" strokeWidth="0.9" />
+                <ellipse cx="200" cy="200" rx="170" ry="68" stroke="currentColor" strokeWidth="0.8" />
+                <ellipse cx="200" cy="200" rx="170" ry="120" stroke="currentColor" strokeWidth="0.7" />
+                <ellipse cx="200" cy="200" rx="68" ry="170" stroke="currentColor" strokeWidth="0.8" />
+                <ellipse cx="200" cy="200" rx="120" ry="170" stroke="currentColor" strokeWidth="0.7" />
+                <line x1="30" y1="200" x2="370" y2="200" stroke="currentColor" strokeWidth="0.7" />
+                <line x1="200" y1="30" x2="200" y2="370" stroke="currentColor" strokeWidth="0.7" />
+              </motion.svg>
+
               {skillsList.map((skill, index) => (
                 <motion.span
                   key={index}

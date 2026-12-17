@@ -124,7 +124,7 @@ export default function ProjectGrid() {
                     <img
                       src={project.thumbnail}
                       alt={`${project.title} Screenshot`}
-                      className="w-full h-full object-cover object-top absolute inset-0"
+                      className="w-full h-full object-contain absolute inset-0"
                       onError={(e) => {
                         e.currentTarget.style.display = "none";
                       }}
@@ -237,7 +237,7 @@ export default function ProjectGrid() {
                 <img
                   src={project.thumbnail}
                   alt={`${project.title} Screenshot`}
-                  className="w-full h-full object-cover object-top absolute inset-0"
+                  className="w-full h-full object-contain absolute inset-0"
                   onError={(e) => {
                     e.currentTarget.style.display = "none";
                   }}
